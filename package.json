@@ -1,0 +1,56 @@
+{
+  "name": "@docreel/mcp",
+  "version": "0.1.0",
+  "description": "Docreel MCP server: let Claude, Cursor, VS Code and other AI agents create narrated help videos and step screenshots of your app, and re-record them after every release.",
+  "mcpName": "io.docreel/mcp",
+  "homepage": "https://docs.docreel.io/mcp",
+  "bugs": {
+    "url": "https://www.docreel.io",
+    "email": "support@docreel.io"
+  },
+  "type": "module",
+  "bin": {
+    "docreel-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --target node18 --clean",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "docreel",
+    "documentation",
+    "help-center",
+    "screenshots",
+    "video",
+    "onboarding",
+    "claude",
+    "cursor",
+    "ai-agent"
+  ],
+  "author": "Docreel <support@docreel.io> (https://www.docreel.io)",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ocoya/docreel-mcp.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}

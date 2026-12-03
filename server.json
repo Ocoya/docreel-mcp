@@ -1,0 +1,54 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.docreel/mcp",
+  "title": "Docreel",
+  "description": "Narrated help videos and step screenshots of your app, re-recorded on every release.",
+  "websiteUrl": "https://www.docreel.io",
+  "repository": {
+    "url": "https://github.com/Ocoya/docreel-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.docreel.io/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@docreel/mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DOCREEL_API_KEY",
+          "description": "Docreel project API key (dr_live_…), from Settings → API and MCP in the Docreel app (https://app.docreel.io).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.docreel.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your Docreel project API key: Bearer dr_live_…",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
