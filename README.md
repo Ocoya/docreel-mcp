@@ -15,6 +15,7 @@
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20stdio-111114?style=flat-square" alt="MCP" /></a>
   <a href="#-tools"><img src="https://img.shields.io/badge/tools-9-E5243B?style=flat-square" alt="9 tools" /></a>
   <a href="#licence"><img src="https://img.shields.io/badge/licence-MIT-111114?style=flat-square" alt="MIT" /></a>
+  <a href="https://glama.ai/mcp/servers/Ocoya/docreel-mcp"><img src="https://glama.ai/mcp/servers/Ocoya/docreel-mcp/badges/score.svg" alt="Docreel MCP server on Glama" /></a>
 </p>
 
 <p align="center">
@@ -251,6 +252,14 @@ One to three minutes per guide. The tools return a run at once and the agent pol
 
 Per key: 120 reads and 30 writes a minute, and 30 new guides an hour. To re-record every guide after a deploy, use the project's [deploy hook](https://docs.docreel.io/deploy-hook) instead of one call per guide.
 </details>
+
+<br />
+
+## 🔎 Try it on Glama
+
+Docreel is listed on [Glama](https://glama.ai/mcp/servers/Ocoya/docreel-mcp). There you can browse its tools and their quality score, and test the server online in the [MCP Inspector](https://glama.ai/mcp/inspector) before you install anything.
+
+<a href="https://glama.ai/mcp/servers/Ocoya/docreel-mcp"><img width="380" height="200" src="https://glama.ai/mcp/servers/Ocoya/docreel-mcp/badges/card.svg" alt="Docreel MCP server on Glama" /></a>
 
 <br />
 
